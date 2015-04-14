@@ -5,7 +5,7 @@ All participants are asked to take some time during the week to work on the Code
 
 http://www.codecademy.com/
 
-###Getting Started###
+###Installations###
 Anaconda contains the actual programs and applications we will be using in this workshop.  Contained in Anaconda is iPython, Numpy, Astropy, Scipy and many more scientific analysis programs.
 
 http://continuum.io/downloads
