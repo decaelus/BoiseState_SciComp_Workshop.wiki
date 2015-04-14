@@ -1,7 +1,7 @@
 ###Introduction###
 To begin let us discuss the scope of these workshops.  Naturally we will be adding content as we go, but the overall aim of these workshops are to help set up and learn how use specific software packages on both UNIX based OS’s and Windows.  The first software package we will start learning will be Anaconda.  We will also work with Git.  
 
-All participants are asked to take some time during the week to work on the Codeacademy course for Python.  It is roughly 13 hours long and is an excellent introduction to the language
+All participants are asked to take some time during the week to work on the Codeacademy course for Python.  It is roughly 13 hours long and is an excellent introduction to the language.
 
 http://www.codecademy.com/
 
