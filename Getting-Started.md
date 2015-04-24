@@ -46,4 +46,4 @@ Fedora:
 
 We still need all users to create a GitHub account, as our repository will be maintained via GitHub.  Please clone the following to your computer:
 
-https://github.com/decaelus/BoiseState_PAC_Workshop	
+https://github.com/decaelus/BoiseState_SciComp_Workshomp
