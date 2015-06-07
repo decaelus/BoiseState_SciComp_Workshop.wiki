@@ -1,1 +1,1 @@
-The Boise State SciComp Workschomp is meant to be a hands-on introduction to scientific programming.  We will be focusing on learning how to install and utilize various applications.  The primary coding language will be Python.  
+The Boise State SciComp Workshop is meant to be a hands-on introduction to scientific programming.  We will be focusing on learning how to install and utilize various applications.  The primary coding language will be Python.  
